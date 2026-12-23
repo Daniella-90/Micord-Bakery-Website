@@ -1,0 +1,176 @@
+/* 1. Basic settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #49352A;
+    background-color: #FFF0E5;
+}
+
+/* 2. Website header */
+header {
+     background-color: #7A3E2D;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 4px solid #D9B77E;
+}
+
+header h1 {
+   color: #FFFFFF;
+    font-size: 32px;
+    margin: 0;
+}
+
+/* 3. Navigation menu */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+nav a {
+   color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F5C6B8;
+}
+
+/* 4. Main content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #49352A;
+    font-size: 28px;
+}
+
+section h3 {
+    color: #B18A55;
+}
+
+/* 5. Links */
+main a {
+    display: inline-block;
+    background-color: #49352A;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main a:hover {
+    background-color: #B18A55;
+}
+
+/* 6. Footer */
+footer {
+    background-color: #49352A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 7. Mobile phone layout */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav li {
+        margin: 5px 8px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+}
+/* PRODUCT SECTION */
+.products {
+    text-align: center;
+    background-color: #FFF0E5;
+    padding: 40px 20px;
+}
+
+.products h2 {
+    color: #7A3E2D;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* INDIVIDUAL PRODUCT CARD */
+.product-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+/* PRODUCT PHOTOGRAPHS */
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/* PRODUCT DESCRIPTION */
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    color: #7A3E2D;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.product-info p {
+    color: #60483C;
+    font-size: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
